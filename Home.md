@@ -1,1 +1,1 @@
-### Welcome to the PublishTest.jl wiki!
+Welcome to the PublishTest.jl wiki!
